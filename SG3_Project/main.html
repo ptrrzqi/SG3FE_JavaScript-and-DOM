@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile & Todo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="app-container">
+      <div class="card profile-section">
+        <div class="profile-header">
+          <img src="images/profile.webp" alt="Avatar" class="avatar" />
+          <div>
+            <h1 id="name-display">Putra Rizaqi Athallah</h1>
+            <p class="role">Front-End Website Developer</p>
+          </div>
+        </div>
+        <p class="bio">
+          Saya seorang mahasiswa yang sedang mempelajari Front-End Web Developmant di GDGoC
+          Telkom University Bandung.
+        </p>
+
+        <button id="switch-mode" class="btn btn-secondary">
+          Switch Mode
+        </button>
+      </div>
+
+      <div class="card todo-section">
+        <h2>My Tasks</h2>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="Tulis tugas baru..."
+          />
+          <button id="add-btn" class="btn btn-primary">Add</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+        </ul>
+      </div>
+    </section>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
